@@ -309,7 +309,7 @@
         {
           "name": "heading",
           "type": "textfield",
-          "title": "Name of heading in note in which to append",
+          "title": "Bare heading name in note to append to (e.g. 'To-do')",
           "required": false,
           "description": "If no heading is set, text will be appended to the end of the daily note"
         },
